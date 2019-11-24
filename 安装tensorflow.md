@@ -1,4 +1,4 @@
-#更改默认下载网址
+#更改默认下载网址\n
 pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/simple
 #创建tensorflow环境
 conda create -n mlcc 
