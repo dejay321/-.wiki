@@ -21,6 +21,9 @@
 # numpy
 官网https://www.numpy.org.cn/
 
+# scipy
+官网https://docs.scipy.org/doc/scipy/reference/index.html
+
 
 # numpy pandas scipy的区别
 Numpy是以矩阵为基础的数学计算模块，纯数学。
