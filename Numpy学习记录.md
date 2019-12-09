@@ -1,4 +1,6 @@
-# numpy官方帮助
+# numpy
+
+#官方帮助
 https://www.numpy.org.cn/article/basics/python_numpy_tutorial.html#python
 
 #索引和切片
