@@ -4,6 +4,9 @@ pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/simple
 conda create -n mlcc 
 #激活环境
 conda activate mlcc
+#安装/更新
+conda install **
+conda update **
 安装tensorflow
 pip install tensorflow==1.15.0（或者其他版本）
 pip install -i https://pypi.tuna.tsinghua.edu.cn/simple --ignore-installed --upgrade tensorflow matplotlib pandas sklearn scipy seaborn（默认安装最新版本）
